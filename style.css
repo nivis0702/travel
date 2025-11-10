@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+body{
+    background-color: gray;
+    padding: 7vh;
+}
+fieldset{
+     height: 90vh;
+    background: linear-gradient(to right, rgba(0,0,0,0)50%,black 50%);
+    background-image: url(./img/img1.jpg);
+    border-radius: 20px;
+    border: 1px solid gray;
+    overflow: hidden;
+}
+header{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    padding-bottom: 30px;
+    background:rgba(0,0,0,0.9);
+    position: relative;
+}
+header .head-logo{
+    border: 5px solid blue;
+    border-right: none;
+    border-bottom: none;
+}
+#click,
+label{
+    display: none;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    
+}
+nav ul li:nth-child(3){
+    text-decoration:underline 2px solid blue;
+}
+ header nav ul li button{
+    padding: 7px;
+    padding-right: 44vh;
+    background: rgb(37, 37, 37);
+    color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+ }
+
+article{
+    background: rgba(0,0,0,0.9);
+    margin-left: 7%;
+    height: 80vh;
+    border-radius: 20px;
+    display: flex;
+    justify-content:left;
+    gap: 40px;
+    padding: 10px;
+    color: white;
+    
+}
+article .join{
+    margin-top: 7vh;
+    line-height: 45px;
+   
+}
+article h2{
+    font-weight: bold;
+    font-size: 1em;
+}
+article h3{
+    font-weight: bold;
+    font-size: 2.5em;
+}
+article h3 b{
+    color: blue;
+ }
+article .join p{
+    font-weight: bold;
+    font-size: 0.7em;
+    }
+article .booking{
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+}
+article .booking button:nth-child(1){
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+}
+article .booking button:nth-child(2){
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 1px solid blue;
+    background: blue;
+    color: white;
+}
+article .account{
+      margin-left: 20vh;
+      position: relative;
+}
+
+article h4{
+    font-weight: bold;
+    font-size: 2.5em;
+    line-height: 30px;
+}
+article .account div{
+    border:1px  solid white;
+    width: 70vh;
+    padding: 7px;
+    border-radius: 20px;
+    position: relative;
+    background: rgb(37, 37, 37);
+    color: white;
+    border: 1px solid black;
+    
+}
+ .account i{
+    color: white;
+    margin-left: 36vh;
+    }
+    .account .user{
+        margin-top: 5px;
+    }
+    .account .First-name{
+        margin-top: 5px;
+    }
+    .account .last-name{
+        margin-top: 5px;
+    }
+    
+    .account .mail{
+        margin-top: 5px;
+    }
+    .account .password{
+        margin-top: 5px;
+        border: 1px solid blue;
+    }
+     .account .password p{
+        color: blue;
+     }
+    .account div input{
+        background: transparent;
+        border: none;
+        margin-left: 10px;
+    }
+    .account div p{
+        color: gray;
+        margin-left: 10px;
+    }
+    input::placeholder{
+        color: white;
+        font-weight: bold;
+    }
+    .account .log{
+        margin-top: 10px;
+        background: transparent;
+        border: none;
+    }
+    .account .log p{
+        color: white;
+        margin-left: 32vh;
+    }
+     .account .log p b{ 
+        color: blue;
+     }
+    .account .create{
+    margin-top: 10px;
+    border:1px  solid white;
+    width: 70vh;
+    padding: 13px;
+    border-radius: 20px;
+    position: relative;
+    background: blue;
+    color: white;
+    border: 1px solid blue;  
+    }
+   .nature{
+    background: rgba(0,0,0,0.9);
+    width: 100%;
+    height: 10vh;
+    margin-left: 15%;
+    border-radius: 20px;
+}
+@media (max-width:1200px){
+    article{ 
+        flex-direction: column;
+    }
+    article .account{
+        margin-left: 0;
+    }
+    body{
+        height: fit-content;
+    }
+    article{
+        height: fit-content;
+    }
+    fieldset{
+        height: fit-content;
+    }
+}
+@media (max-width:976px){
+    body{
+        padding: 10vh;
+    }
+       nav{
+           position: absolute;
+          left: -97vh;
+          font-size: 1.5em;
+          background:rgba(39, 39, 39, 0.9);
+          padding: 10px;
+          border-radius: 20px;
+        }
+        nav ul{
+            flex-direction: column;
+            gap: 20px;
+        }
+             label{
+            display:flex;
+             }
+        #click:checked~nav{
+            left: 20px;
+            top: 60px;
+        }
+    article h2{
+    font-size: 2em;
+}
+article .account div{
+    width: 50vh;
+}
+ .account .log p{
+    margin-left: 10vh;
+ }
+  .account .create{
+    width: 50vh;
+  }
+
+article .booking button:nth-child(1){
+    padding: 10px 30px;
+    font-size: 1.8em;
+
+}
+article .booking button:nth-child(2){
+    padding: 10px 40px;
+    font-size: 1.8em;
+
+}
+}
+@media (max-width:596px){
+ body{
+    padding: 10px;
+ }
+ article{
+    margin-left: 0;
+ }
+ .nature{
+    margin-left: 0;
+ }
+.account{
+    padding: 10px;
+}
+article .join p{
+    font-size: 1em;
+}
+article .account div{
+    width: 38vh;
+}
+ .account .log p{
+    margin-left: 0;
+ }
+  .account .create{
+    width: 38vh;
+  }
+
+article .booking button:nth-child(1){
+    padding: 1px;
+    width: 50%;
+    font-size: 1.8em;
+
+}
+article .booking button:nth-child(2){
+    padding: 1px;
+    width: 50%;
+    font-size: 1.8em;
+
+}
+article .booking{
+    flex-direction: column;
+}
+.account i{
+    position: absolute;
+    right: 3vh;
+    bottom: 2vh;
+    }
+}
+   
+  
+
